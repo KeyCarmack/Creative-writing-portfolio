@@ -1,18 +1,171 @@
 <!DOCTYPE html>
 <html lang=“en”>
 <head>
-  <meta charset=“UTF-8">
-  <meta name=“viewport” content=“width=device-width, initial-scale=1.0">
-  <title>Keyerra Carmack | Creative Writing</title>
-</head>
-<body>
-  <h1>Keyerra Carmack</h1>
-  <p>Entertainment Editorials & Creative Copywriting</p>
+<meta charset=“UTF-8">
+<meta name=“viewport” content=“width=device-width, initial-scale=1.0">
+<title>Keyerra Carmack | Creative Writing</title>
 
-  <h2>Explore My Writing</h2>
-  <ul>
-    <li>Entertainment & Editorial Writing</li>
-    <li>Copywriting</li>
-  </ul>
+<style>
+
+ {box-sizing: border-box;}
+
+body {
+margin: 0;
+background: #FAF3E8;
+color: #3D2B25;
+font-family: Georgia, serif;
+}
+
+header {
+text-align: center;
+padding: 75px 20px 60px;
+border-bottom: 1px solid #B18B72;
+}
+
+.eyebrow {
+color: #A45A4D;
+font-family: Arial, sans-serif;
+font-size: 12px;
+letter-spacing: 3px;
+text-transform: uppercase;
+}
+
+h1 {
+font-size: clamp(38px, 8vw, 64px);
+font-weight: normal;
+margin: 20px 0;
+}
+
+.subtitle {
+font-size: 17px;
+color: #70594B;
+line-height: 1.7;
+}
+
+main {
+max-width: 1000px;
+margin: auto;
+padding: 55px 20px;
+}
+
+h2 {
+font-size: 32px;
+font-weight: normal;
+text-align: center;
+margin-bottom: 35px;
+}
+
+.cards {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 24px;
+}
+
+.card {
+background: #FFF9F1;
+border: 1px solid #D8C1AD;
+border-radius: 14px;
+padding: 35px 25px;
+}
+
+.card h3 {
+font-size: 26px;
+font-weight: normal;
+}
+
+.card p {
+font-family: Arial, sans-serif;
+color: #70594B;
+line-height: 1.7;
+font-size: 15px;
+}
+
+.button {
+display: inline-block;
+margin-top: 18px;
+padding: 13px 22px;
+background: #EF655E;
+color: white;
+border: 2px solid #D94B4B;
+border-radius: 30px;
+font-family: Arial, sans-serif;
+font-size: 14px;
+font-weight: bold;
+text-decoration: none;
+}
+
+.button:hover {
+background: #D94B4B;
+}
+
+.button:focus-visible {
+outline: 3px solid #3D2B25;
+outline-offset: 3px;
+}
+
+footer {
+text-align: center;
+padding: 35px 20px;
+color: #70594B;
+font-family: Arial, sans-serif;
+font-size: 13px;
+}
+
+@media (max-width: 650px) {
+.cards {
+grid-template-columns: 1fr;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class=“eyebrow”>The Writing Edition</div>
+
+<h1>Keyerra Carmack</h1>
+
+<p class=“subtitle”>
+Entertainment Editorials & Creative Copywriting
+</p>
+</header>
+
+<main>
+<h2>Explore My Writing</h2>
+
+<div class=“cards”>
+
+ <section class="card">
+   <div class="eyebrow">01 / Editorial</div>
+   <h3>Entertainment & Editorials</h3>
+   <p>
+     Film, television, entertainment commentary,
+     and Top 10 features.
+   </p>
+   <a class="button" href="editorials.html">
+     Explore Editorials &rarr;
+   </a>
+ </section>
+ 
+ <section class="card">
+   <div class="eyebrow">02 / Creative</div>
+   <h3>Copywriting</h3>
+   <p>
+     Creative campaigns, promotional writing,
+     advertising concepts, and brand messaging.
+   </p>
+   <a class="button" href="copywriting.html">
+     Explore Copywriting &rarr;
+   </a>
+ </section>
+
+</div>
+</main>
+
+<footer>
+© 2026 Keyerra Carmack
+</footer>
+
 </body>
 </html>
